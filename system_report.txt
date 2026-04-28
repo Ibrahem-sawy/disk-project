@@ -1,0 +1,5 @@
+User: omarsawy
+OS: Linux
+OS Version: 6.19.14-200.fc43.x86_64
+Free Disk Space: 3 GB
+Total Memory: 3 GB
